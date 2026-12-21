@@ -14,8 +14,8 @@ I help application development teams across government build **secure, accessibl
 - **Turning technical findings into clear, decision-ready reporting** for leaders and stakeholders
 
 ### 📫 Connect
-- 💼 LinkedIn: [your-linkedin](https://www.linkedin.com/in/christopher-smith-bba-cphr-shrm-scp-762bb454)
-- 🐙 GitHub: [@your-username](https://github.com/SmittyEh)
+- 💼 LinkedIn: [Chris Smith](https://www.linkedin.com/in/christopher-smith-bba-cphr-shrm-scp-762bb454)
+- 🐙 GitHub: [@SmittyEh](https://github.com/SmittyEh)
 
 ---
 
